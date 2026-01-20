@@ -1,2 +1,22 @@
 # dbt_study_notes
+
 A repo for my own dbt study notes
+
+- https://hub.getdbt.com/
+- https://docs.getdbt.com/docs/introduction
+- https://docs.getdbt.com/docs/build/packages
+
+dbt: data build tool
+
+- used for coding data transformation
+- provides modularity and templating feature (jinja temnplating)
+- compute is external (Snowlake, Databricks etc.)
+
+dbt models:
+
+- a model is a SELECT clause plus Jinja templating feature
+
+dbt core: CLI tool & open source Python library; you manage it
+dbt cloud: managed paid service/product by dbt company; similar to databricks as a product created on top o Spark 
+dbt canvas: drag and drop product for dbt non-coding users
+
