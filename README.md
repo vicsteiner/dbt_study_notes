@@ -25,7 +25,7 @@ uv init
 # create a .venv folder with your virtual environment
 uv sync
 # you can activate your environment
-source .venv//bin/activate
+source .venv/bin/activate
 uv add dbt-core dbt-databricks
 # dbt init for setting up the project and connection
 dbt init
