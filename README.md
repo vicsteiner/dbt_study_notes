@@ -19,6 +19,8 @@ dbt canvas: drag and drop product for dbt non-coding users
 
 Practice
 
+uv docs can be fint at https://docs.astral.sh/uv/
+
 ```bash
 # initiate project
 uv init
@@ -26,6 +28,7 @@ uv init
 uv sync
 # you can activate your environment
 source .venv/bin/activate
+# add python libraries to the project
 uv add dbt-core dbt-databricks
 # dbt init for setting up the project and connection
 dbt init
